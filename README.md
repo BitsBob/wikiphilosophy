@@ -15,6 +15,9 @@ $ wikiosophy black hole
 Reached Philosophy in 6 hop(s).
 ```
 
+## Download from AUR
+`yay -S wikiosophy`
+
 ## Usage
 
 ```
